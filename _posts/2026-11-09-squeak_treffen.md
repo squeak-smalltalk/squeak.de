@@ -26,7 +26,16 @@ Hasso-Plattner-Institut für Digital Engineering gGmbH
 
 Wir sind voraussichtlich in der Kommunikationszone C-E im Haus ABC (<https://hpi.de/kontakt/>). Am besten benutzt ihr diese Tür hier: <https://what3words.com/enthusiastisch.gruppe.anspielen> (Das ist ein Link auf die genaue Position auf der Karte.)
 
-Alternativ stellen wir eine virtuelle Verbindung zum Treffpunkt über *Zoom* oder *Microsoft Teams* bereit.
+Alternativ stellen wir eine virtuelle Verbindung zum Treffpunkt über *Microsoft Teams* bereit. Ihr benötigt eine Webcam (ggf. mit Mikrofon) und einen aktuellen Web-Browser wie z.B. Firefox, Chrome, Edge, oder Safari. Falls euer Laptop Windows hat könnt ihr auch die [Microsoft Teams App](https://www.microsoft.com/en-us/microsoft-teams/download-app) installieren.
+
+Die Zugangsdaten für das Meeting sind wie folgt:
+
+- https://teams.microsoft.com/meet/399123874476386?p=Y6eN2xUXOS83UD5THB
+- Besprechungs-ID: 399 123 874 476 386
+- Passcode: yu3wB7dK
+
+Falls ihr auf unerwartete Probleme stoßen solltet, könnt ihr mich kurzfristig unter [marcel.taeumel@hpi.de](mailto:marcel.taeumel@hpi.de) kontaktieren.
+
 
 **Wir wird das ablaufen?**
 
